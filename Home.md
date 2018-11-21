@@ -1,4 +1,3 @@
-# Welcome 
 ## Welcome to the MHW Kulve Taroth Droprate Editor wiki!
 
 Please refer to the sidebar (on the right) for details.
