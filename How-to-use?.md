@@ -1,4 +1,4 @@
-1) Download from https://github.com/jasonycw/MHW-Kulve-Taroth-Droprate-Editor/releases or https://www.nexusmods.com/monsterhunterworld/mods/526
+1) Download from [Nexusmods](https://www.nexusmods.com/monsterhunterworld/mods/526) or [Release page](https://github.com/jasonycw/MHW-Kulve-Taroth-Droprate-Editor/releases)
 2) Unzip and run the exe 
 3) If you already got a `em117_grade_lot.em117glt` file under `steamapps\common\Monster Hunter World\nativePC\common\equip`
    - [Load] it using the load button
