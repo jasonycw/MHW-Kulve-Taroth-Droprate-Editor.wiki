@@ -1,1 +1,1 @@
-Support on [Nexusmods](https://www.nexusmods.com/monsterhunterworld/mods/526) page
+Check out the [Nexusmods](https://www.nexusmods.com/monsterhunterworld/mods/526) page
