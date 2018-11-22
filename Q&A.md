@@ -12,6 +12,6 @@ Just use the .exe and click [Save], it will create it for you
 Yes, but only the `em117_grade_lot.em117glt` file under `steamapps\common\Monster Hunter World\nativePC\common\equip` will be loaded in game
 6) I got an issue!<br>
 [Create an Issue](https://github.com/jasonycw/MHW-Kulve-Taroth-Droprate-Editor/issues/new/choose) and try make it as detail as possible. <br>
-Issue only contain "It is not working for me" doesn't help :)
+Issue only contain "It is not working for me" doesn't help 😂
 7) I am a programmer and want to help update it!<br>
-PR are welcome :)
+PR are welcome 👍
